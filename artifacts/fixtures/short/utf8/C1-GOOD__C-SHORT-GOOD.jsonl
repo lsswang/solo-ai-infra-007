@@ -1,0 +1,7 @@
+{"kind":"trip","tripNo":"C-SHORT-GOOD","declaredBoxes":5}
+{"kind":"box","tripNo":"C-SHORT-GOOD","seq":1,"boxNo":"BX-G-001","detail":{"sku":"TZX-600400","name":"标准周转箱","weightKg":12.5,"stackable":true}}
+{"kind":"box","tripNo":"C-SHORT-GOOD","seq":2,"boxNo":"BX-箱号-甲-002","detail":{"sku":"TZX-深-08","name":"深嵌套说明箱","depthNote":{"level1":{"level2":{"level3":{"level4":{"level5":{"level6":{"level7":{"text":"周转箱合法说明：防雨、防潮、最多八层嵌套","seq":1}}}}}}}},"tags":["中文标签","八层","legal"]}}
+{"kind":"box","tripNo":"C-SHORT-GOOD","seq":3,"boxNo":"BX-G-003","detail":{"items":[{"code":"A-01","qty":2},{"code":"A-02","qty":5,"pack":{"inner":[1,2,{"ok":true}]}}],"note":"数组与对象混合嵌套"}}
+{"kind":"box","tripNo":"C-SHORT-GOOD","seq":4,"boxNo":"BX-G-004","detail":{"note":"含引号\"与反斜杠\\的合法文本\t制表","escaped":"换行不应出现原始换行: \\n"}}
+{"kind":"box","tripNo":"C-SHORT-GOOD","seq":5,"boxNo":"BX-G-005","detail":{"weightKg":0,"fragile":null,"count":0,"ratio":3.5}}
+{"kind":"confirm","tripNo":"C-SHORT-GOOD","declaredBoxes":5}

@@ -1,0 +1,275 @@
+{
+  "report": "/workspace/交付报告.md",
+  "matrixPassed": true,
+  "e2ePassed": true,
+  "e2eChecks": [
+    {
+      "name": "live server healthy",
+      "ok": true
+    },
+    {
+      "name": "trip identity readable first on connection",
+      "ok": true
+    },
+    {
+      "name": "box1 visible in audit BEFORE next chunk",
+      "ok": true
+    },
+    {
+      "name": "dispatch inventory stays 0 while box pending",
+      "ok": true
+    },
+    {
+      "name": "box2 visible while unconfirmed",
+      "ok": true
+    },
+    {
+      "name": "inventory still 0 with 2 pending boxes",
+      "ok": true
+    },
+    {
+      "name": "commit only after matching confirm",
+      "ok": true
+    },
+    {
+      "name": "inventory becomes exactly 2 after confirm",
+      "ok": true
+    },
+    {
+      "name": "receipt cause is explicit success",
+      "ok": true
+    },
+    {
+      "name": "live: event order + monotonic timestamps",
+      "ok": true
+    },
+    {
+      "name": "utf8/whole replay sent all bytes",
+      "ok": true
+    },
+    {
+      "name": "utf8-whole: all connections processed (terminal + resend)",
+      "ok": true
+    },
+    {
+      "name": "utf8-whole C-SHORT-EMPTY status=committed/ok",
+      "ok": true
+    },
+    {
+      "name": "utf8-whole C-SHORT-EMPTY receipt has explicit cause",
+      "ok": true
+    },
+    {
+      "name": "utf8-whole C-SHORT-GOOD status=committed/ok",
+      "ok": true
+    },
+    {
+      "name": "utf8-whole C-SHORT-GOOD receipt has explicit cause",
+      "ok": true
+    },
+    {
+      "name": "utf8-whole C-SHORT-MISMATCH status=rejected/declaration_mismatch",
+      "ok": true
+    },
+    {
+      "name": "utf8-whole C-SHORT-MISMATCH receipt has explicit cause",
+      "ok": true
+    },
+    {
+      "name": "utf8-whole C-SHORT-CONFLICT status=rejected/conflicting_box_details",
+      "ok": true
+    },
+    {
+      "name": "utf8-whole C-SHORT-CONFLICT receipt has explicit cause",
+      "ok": true
+    },
+    {
+      "name": "utf8-whole C-SHORT-TRUNC status=rejected/truncated_record",
+      "ok": true
+    },
+    {
+      "name": "utf8-whole C-SHORT-TRUNC receipt has explicit cause",
+      "ok": true
+    },
+    {
+      "name": "utf8-whole C-SHORT-NEXT status=committed/ok",
+      "ok": true
+    },
+    {
+      "name": "utf8-whole C-SHORT-NEXT receipt has explicit cause",
+      "ok": true
+    },
+    {
+      "name": "utf8-whole: final inventory total = 7",
+      "ok": true
+    },
+    {
+      "name": "utf8-whole: committed trip order",
+      "ok": true
+    },
+    {
+      "name": "utf8-whole: mismatch receipt numbers (declared 4 vs actual 3)",
+      "ok": true
+    },
+    {
+      "name": "utf8-whole: conflict pair retained with both details",
+      "ok": true
+    },
+    {
+      "name": "utf8-whole: truncated trip keeps 2 pending boxes queryable",
+      "ok": true
+    },
+    {
+      "name": "utf8-whole: next trip owns reused box numbers, no merging",
+      "ok": true
+    },
+    {
+      "name": "utf8-whole: ledger BX-M-001 -> C-SHORT-NEXT",
+      "ok": true
+    },
+    {
+      "name": "utf8-whole: ledger BX-C-001 -> C-SHORT-NEXT",
+      "ok": true
+    },
+    {
+      "name": "utf8-whole: failed trips absent from committed order",
+      "ok": true
+    },
+    {
+      "name": "utf8-whole: resend returned existing receipt, no double posting",
+      "ok": true
+    },
+    {
+      "name": "direct UTF-8 Chinese box number present",
+      "ok": true
+    },
+    {
+      "name": "eight-level description present in UTF-8 run",
+      "ok": true
+    },
+    {
+      "name": "utf8-whole: event order + monotonic timestamps",
+      "ok": true
+    },
+    {
+      "name": "ascii/byte replay sent all bytes",
+      "ok": true
+    },
+    {
+      "name": "ascii-byte: all connections processed (terminal + resend)",
+      "ok": true
+    },
+    {
+      "name": "ascii-byte C-SHORT-EMPTY status=committed/ok",
+      "ok": true
+    },
+    {
+      "name": "ascii-byte C-SHORT-EMPTY receipt has explicit cause",
+      "ok": true
+    },
+    {
+      "name": "ascii-byte C-SHORT-GOOD status=committed/ok",
+      "ok": true
+    },
+    {
+      "name": "ascii-byte C-SHORT-GOOD receipt has explicit cause",
+      "ok": true
+    },
+    {
+      "name": "ascii-byte C-SHORT-MISMATCH status=rejected/declaration_mismatch",
+      "ok": true
+    },
+    {
+      "name": "ascii-byte C-SHORT-MISMATCH receipt has explicit cause",
+      "ok": true
+    },
+    {
+      "name": "ascii-byte C-SHORT-CONFLICT status=rejected/conflicting_box_details",
+      "ok": true
+    },
+    {
+      "name": "ascii-byte C-SHORT-CONFLICT receipt has explicit cause",
+      "ok": true
+    },
+    {
+      "name": "ascii-byte C-SHORT-TRUNC status=rejected/truncated_record",
+      "ok": true
+    },
+    {
+      "name": "ascii-byte C-SHORT-TRUNC receipt has explicit cause",
+      "ok": true
+    },
+    {
+      "name": "ascii-byte C-SHORT-NEXT status=committed/ok",
+      "ok": true
+    },
+    {
+      "name": "ascii-byte C-SHORT-NEXT receipt has explicit cause",
+      "ok": true
+    },
+    {
+      "name": "ascii-byte: final inventory total = 7",
+      "ok": true
+    },
+    {
+      "name": "ascii-byte: committed trip order",
+      "ok": true
+    },
+    {
+      "name": "ascii-byte: mismatch receipt numbers (declared 4 vs actual 3)",
+      "ok": true
+    },
+    {
+      "name": "ascii-byte: conflict pair retained with both details",
+      "ok": true
+    },
+    {
+      "name": "ascii-byte: truncated trip keeps 2 pending boxes queryable",
+      "ok": true
+    },
+    {
+      "name": "ascii-byte: next trip owns reused box numbers, no merging",
+      "ok": true
+    },
+    {
+      "name": "ascii-byte: ledger BX-M-001 -> C-SHORT-NEXT",
+      "ok": true
+    },
+    {
+      "name": "ascii-byte: ledger BX-C-001 -> C-SHORT-NEXT",
+      "ok": true
+    },
+    {
+      "name": "ascii-byte: failed trips absent from committed order",
+      "ok": true
+    },
+    {
+      "name": "ascii-byte: resend returned existing receipt, no double posting",
+      "ok": true
+    },
+    {
+      "name": "escaped \\uXXXX box number decoded to Chinese",
+      "ok": true
+    },
+    {
+      "name": "eight-level legal description survived escape",
+      "ok": true
+    },
+    {
+      "name": "escaped quote/backslash record parsed",
+      "ok": true
+    },
+    {
+      "name": "ascii-byte: event order + monotonic timestamps",
+      "ok": true
+    }
+  ],
+  "benchPassed": true,
+  "benchGates": {
+    "wallGatePass": true,
+    "rssGatePass": true,
+    "outcomesPass": true,
+    "allPassed": true
+  },
+  "largeAvgRecordBodyBytes": 147.16
+}

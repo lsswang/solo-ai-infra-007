@@ -1,0 +1,813 @@
+{
+  "checks": [
+    {
+      "name": "live server healthy",
+      "ok": true,
+      "detail": "tcp=49431 http=38701"
+    },
+    {
+      "name": "trip identity readable first on connection",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "box1 visible in audit BEFORE next chunk",
+      "ok": true,
+      "detail": "pollLatency=0.78ms serverOffset=51.362ms"
+    },
+    {
+      "name": "dispatch inventory stays 0 while box pending",
+      "ok": true,
+      "detail": {
+        "totalBoxes": 0,
+        "committedTripCount": 0,
+        "committedTrips": [],
+        "distinctBoxNumbers": 0
+      }
+    },
+    {
+      "name": "box2 visible while unconfirmed",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "inventory still 0 with 2 pending boxes",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "commit only after matching confirm",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "inventory becomes exactly 2 after confirm",
+      "ok": true,
+      "detail": {
+        "totalBoxes": 2,
+        "committedTripCount": 1,
+        "committedTrips": [
+          "E2E-LIVE-VIS"
+        ],
+        "distinctBoxNumbers": 2
+      }
+    },
+    {
+      "name": "receipt cause is explicit success",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "live: event order + monotonic timestamps",
+      "ok": true,
+      "detail": "conns=1 terminal=['ok']"
+    },
+    {
+      "name": "utf8/whole replay sent all bytes",
+      "ok": true,
+      "detail": {
+        "chunks": 7,
+        "bytes": 4033,
+        "connections": 7,
+        "sendSeconds": 0.00014275898865889758,
+        "wallSeconds": 0.00014972400094848126,
+        "perConnection": [
+          {
+            "chunks": 1,
+            "bytes": 121,
+            "sendSeconds": 5.27159936609678e-05
+          },
+          {
+            "chunks": 1,
+            "bytes": 1133,
+            "sendSeconds": 1.956000050995499e-05
+          },
+          {
+            "chunks": 1,
+            "bytes": 412,
+            "sendSeconds": 1.5347999578807503e-05
+          },
+          {
+            "chunks": 1,
+            "bytes": 500,
+            "sendSeconds": 1.6849000530783087e-05
+          },
+          {
+            "chunks": 1,
+            "bytes": 363,
+            "sendSeconds": 1.3721000868827105e-05
+          },
+          {
+            "chunks": 1,
+            "bytes": 1133,
+            "sendSeconds": 1.2719996448140591e-05
+          },
+          {
+            "chunks": 1,
+            "bytes": 371,
+            "sendSeconds": 1.1844997061416507e-05
+          }
+        ]
+      }
+    },
+    {
+      "name": "utf8-whole: all connections processed (terminal + resend)",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "utf8-whole C-SHORT-EMPTY status=committed/ok",
+      "ok": true,
+      "detail": {
+        "got": [
+          "committed",
+          "ok",
+          0
+        ],
+        "cause": "车末确认收到，申报箱数与已核明细吻合，库存已入账。"
+      }
+    },
+    {
+      "name": "utf8-whole C-SHORT-EMPTY receipt has explicit cause",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "utf8-whole C-SHORT-GOOD status=committed/ok",
+      "ok": true,
+      "detail": {
+        "got": [
+          "committed",
+          "ok",
+          5
+        ],
+        "cause": "车末确认收到，申报箱数与已核明细吻合，库存已入账。"
+      }
+    },
+    {
+      "name": "utf8-whole C-SHORT-GOOD receipt has explicit cause",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "utf8-whole C-SHORT-MISMATCH status=rejected/declaration_mismatch",
+      "ok": true,
+      "detail": {
+        "got": [
+          "rejected",
+          "declaration_mismatch",
+          3
+        ],
+        "cause": "车末申报 4 箱与已收齐明细 3 箱不符，库存不入账。"
+      }
+    },
+    {
+      "name": "utf8-whole C-SHORT-MISMATCH receipt has explicit cause",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "utf8-whole C-SHORT-CONFLICT status=rejected/conflicting_box_details",
+      "ok": true,
+      "detail": {
+        "got": [
+          "rejected",
+          "conflicting_box_details",
+          3
+        ],
+        "cause": "同一箱号出现两套相互冲突的明细，无法核销，库存不入账。"
+      }
+    },
+    {
+      "name": "utf8-whole C-SHORT-CONFLICT receipt has explicit cause",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "utf8-whole C-SHORT-TRUNC status=rejected/truncated_record",
+      "ok": true,
+      "detail": {
+        "got": [
+          "rejected",
+          "truncated_record",
+          2
+        ],
+        "cause": "车次连接结束时最后一条记录只到达半条（JSON 未闭合），无法完整核验，库存不入账。"
+      }
+    },
+    {
+      "name": "utf8-whole C-SHORT-TRUNC receipt has explicit cause",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "utf8-whole C-SHORT-NEXT status=committed/ok",
+      "ok": true,
+      "detail": {
+        "got": [
+          "committed",
+          "ok",
+          2
+        ],
+        "cause": "车末确认收到，申报箱数与已核明细吻合，库存已入账。"
+      }
+    },
+    {
+      "name": "utf8-whole C-SHORT-NEXT receipt has explicit cause",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "utf8-whole: final inventory total = 7",
+      "ok": true,
+      "detail": {
+        "totalBoxes": 7,
+        "committedTripCount": 3,
+        "committedTrips": [
+          "C-SHORT-EMPTY",
+          "C-SHORT-GOOD",
+          "C-SHORT-NEXT"
+        ],
+        "distinctBoxNumbers": 7
+      }
+    },
+    {
+      "name": "utf8-whole: committed trip order",
+      "ok": true,
+      "detail": [
+        "C-SHORT-EMPTY",
+        "C-SHORT-GOOD",
+        "C-SHORT-NEXT"
+      ]
+    },
+    {
+      "name": "utf8-whole: mismatch receipt numbers (declared 4 vs actual 3)",
+      "ok": true,
+      "detail": {
+        "receiptId": "RCpt-C-SHORT-MISMATCH-declaration_mismatch",
+        "tripNo": "C-SHORT-MISMATCH",
+        "status": "rejected",
+        "code": "declaration_mismatch",
+        "reasons": [
+          "declaration_mismatch"
+        ],
+        "cause": "车末申报 4 箱与已收齐明细 3 箱不符，库存不入账。",
+        "source": "confirm",
+        "headerDeclared": 3,
+        "confirmDeclared": 4,
+        "verifiedCount": 3,
+        "pendingBoxCount": 3,
+        "conflicts": [],
+        "recordedAt": "2026-12-09T15:18:02.052+00:00"
+      }
+    },
+    {
+      "name": "utf8-whole: conflict pair retained with both details",
+      "ok": true,
+      "detail": [
+        {
+          "boxNo": "BX-C-001",
+          "firstSeq": 1,
+          "firstDetail": {
+            "weightKg": 10.0,
+            "state": "empty",
+            "owner": "甲班"
+          },
+          "secondSeq": 3,
+          "secondDetail": {
+            "weightKg": 99.0,
+            "state": "loaded",
+            "owner": "乙班"
+          }
+        }
+      ]
+    },
+    {
+      "name": "utf8-whole: truncated trip keeps 2 pending boxes queryable",
+      "ok": true,
+      "detail": {
+        "boxNos": [
+          "BX-T-001",
+          "BX-T-002"
+        ],
+        "leftoverBytes": 117,
+        "preview": "\n{\"kind\":\"box\",\"tripNo\":\"C-SHORT-TRUNC\",\"seq\":3,\"boxNo\":\"BX-T-003\",\"detail\":{\"weightKg\":7.7,\"note\":{\"level1\":{\"level2"
+      }
+    },
+    {
+      "name": "utf8-whole: next trip owns reused box numbers, no merging",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "utf8-whole: ledger BX-M-001 -> C-SHORT-NEXT",
+      "ok": true,
+      "detail": {
+        "tripNo": "C-SHORT-NEXT",
+        "seq": 1,
+        "conn": "tcp-00007"
+      }
+    },
+    {
+      "name": "utf8-whole: ledger BX-C-001 -> C-SHORT-NEXT",
+      "ok": true,
+      "detail": {
+        "tripNo": "C-SHORT-NEXT",
+        "seq": 2,
+        "conn": "tcp-00007"
+      }
+    },
+    {
+      "name": "utf8-whole: failed trips absent from committed order",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "utf8-whole: resend returned existing receipt, no double posting",
+      "ok": true,
+      "detail": {
+        "resendAttempts": [
+          {
+            "conn": "tcp-00006",
+            "at": "2026-12-09T15:18:02.054+00:00",
+            "boxMessages": 5,
+            "declared": 5
+          }
+        ],
+        "receiptId": "RCpt-C-SHORT-GOOD-ok"
+      }
+    },
+    {
+      "name": "direct UTF-8 Chinese box number present",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "eight-level description present in UTF-8 run",
+      "ok": true,
+      "detail": "depth=8"
+    },
+    {
+      "name": "utf8-whole: event order + monotonic timestamps",
+      "ok": true,
+      "detail": "conns=7 terminal=['ok', 'ok', 'declaration_mismatch', 'conflicting_box_details', 'truncated_record', 'ok', 'ok']"
+    },
+    {
+      "name": "ascii/byte replay sent all bytes",
+      "ok": true,
+      "detail": {
+        "bytes": 4508,
+        "chunks": 4508
+      }
+    },
+    {
+      "name": "ascii-byte: all connections processed (terminal + resend)",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "ascii-byte C-SHORT-EMPTY status=committed/ok",
+      "ok": true,
+      "detail": {
+        "got": [
+          "committed",
+          "ok",
+          0
+        ],
+        "cause": "车末确认收到，申报箱数与已核明细吻合，库存已入账。"
+      }
+    },
+    {
+      "name": "ascii-byte C-SHORT-EMPTY receipt has explicit cause",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "ascii-byte C-SHORT-GOOD status=committed/ok",
+      "ok": true,
+      "detail": {
+        "got": [
+          "committed",
+          "ok",
+          5
+        ],
+        "cause": "车末确认收到，申报箱数与已核明细吻合，库存已入账。"
+      }
+    },
+    {
+      "name": "ascii-byte C-SHORT-GOOD receipt has explicit cause",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "ascii-byte C-SHORT-MISMATCH status=rejected/declaration_mismatch",
+      "ok": true,
+      "detail": {
+        "got": [
+          "rejected",
+          "declaration_mismatch",
+          3
+        ],
+        "cause": "车末申报 4 箱与已收齐明细 3 箱不符，库存不入账。"
+      }
+    },
+    {
+      "name": "ascii-byte C-SHORT-MISMATCH receipt has explicit cause",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "ascii-byte C-SHORT-CONFLICT status=rejected/conflicting_box_details",
+      "ok": true,
+      "detail": {
+        "got": [
+          "rejected",
+          "conflicting_box_details",
+          3
+        ],
+        "cause": "同一箱号出现两套相互冲突的明细，无法核销，库存不入账。"
+      }
+    },
+    {
+      "name": "ascii-byte C-SHORT-CONFLICT receipt has explicit cause",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "ascii-byte C-SHORT-TRUNC status=rejected/truncated_record",
+      "ok": true,
+      "detail": {
+        "got": [
+          "rejected",
+          "truncated_record",
+          2
+        ],
+        "cause": "车次连接结束时最后一条记录只到达半条（JSON 未闭合），无法完整核验，库存不入账。"
+      }
+    },
+    {
+      "name": "ascii-byte C-SHORT-TRUNC receipt has explicit cause",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "ascii-byte C-SHORT-NEXT status=committed/ok",
+      "ok": true,
+      "detail": {
+        "got": [
+          "committed",
+          "ok",
+          2
+        ],
+        "cause": "车末确认收到，申报箱数与已核明细吻合，库存已入账。"
+      }
+    },
+    {
+      "name": "ascii-byte C-SHORT-NEXT receipt has explicit cause",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "ascii-byte: final inventory total = 7",
+      "ok": true,
+      "detail": {
+        "totalBoxes": 7,
+        "committedTripCount": 3,
+        "committedTrips": [
+          "C-SHORT-EMPTY",
+          "C-SHORT-GOOD",
+          "C-SHORT-NEXT"
+        ],
+        "distinctBoxNumbers": 7
+      }
+    },
+    {
+      "name": "ascii-byte: committed trip order",
+      "ok": true,
+      "detail": [
+        "C-SHORT-EMPTY",
+        "C-SHORT-GOOD",
+        "C-SHORT-NEXT"
+      ]
+    },
+    {
+      "name": "ascii-byte: mismatch receipt numbers (declared 4 vs actual 3)",
+      "ok": true,
+      "detail": {
+        "receiptId": "RCpt-C-SHORT-MISMATCH-declaration_mismatch",
+        "tripNo": "C-SHORT-MISMATCH",
+        "status": "rejected",
+        "code": "declaration_mismatch",
+        "reasons": [
+          "declaration_mismatch"
+        ],
+        "cause": "车末申报 4 箱与已收齐明细 3 箱不符，库存不入账。",
+        "source": "confirm",
+        "headerDeclared": 3,
+        "confirmDeclared": 4,
+        "verifiedCount": 3,
+        "pendingBoxCount": 3,
+        "conflicts": [],
+        "recordedAt": "2026-12-09T15:18:02.687+00:00"
+      }
+    },
+    {
+      "name": "ascii-byte: conflict pair retained with both details",
+      "ok": true,
+      "detail": [
+        {
+          "boxNo": "BX-C-001",
+          "firstSeq": 1,
+          "firstDetail": {
+            "weightKg": 10.0,
+            "state": "empty",
+            "owner": "甲班"
+          },
+          "secondSeq": 3,
+          "secondDetail": {
+            "weightKg": 99.0,
+            "state": "loaded",
+            "owner": "乙班"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ascii-byte: truncated trip keeps 2 pending boxes queryable",
+      "ok": true,
+      "detail": {
+        "boxNos": [
+          "BX-T-001",
+          "BX-T-002"
+        ],
+        "leftoverBytes": 136,
+        "preview": "\n{\"kind\":\"box\",\"tripNo\":\"C-SHORT-TRUNC\",\"seq\":3,\"boxNo\":\"BX-T-003\",\"detail\":{\"weightKg\":7.7,\"note\":{\"level1\":{\"level2\":{"
+      }
+    },
+    {
+      "name": "ascii-byte: next trip owns reused box numbers, no merging",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "ascii-byte: ledger BX-M-001 -> C-SHORT-NEXT",
+      "ok": true,
+      "detail": {
+        "tripNo": "C-SHORT-NEXT",
+        "seq": 1,
+        "conn": "tcp-00007"
+      }
+    },
+    {
+      "name": "ascii-byte: ledger BX-C-001 -> C-SHORT-NEXT",
+      "ok": true,
+      "detail": {
+        "tripNo": "C-SHORT-NEXT",
+        "seq": 2,
+        "conn": "tcp-00007"
+      }
+    },
+    {
+      "name": "ascii-byte: failed trips absent from committed order",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "ascii-byte: resend returned existing receipt, no double posting",
+      "ok": true,
+      "detail": {
+        "resendAttempts": [
+          {
+            "conn": "tcp-00006",
+            "at": "2026-12-09T15:18:02.690+00:00",
+            "boxMessages": 5,
+            "declared": 5
+          }
+        ],
+        "receiptId": "RCpt-C-SHORT-GOOD-ok"
+      }
+    },
+    {
+      "name": "escaped \\uXXXX box number decoded to Chinese",
+      "ok": true,
+      "detail": [
+        "BX-G-001",
+        "BX-箱号-甲-002",
+        "BX-G-003",
+        "BX-G-004",
+        "BX-G-005"
+      ]
+    },
+    {
+      "name": "eight-level legal description survived escape",
+      "ok": true,
+      "detail": "depth=8"
+    },
+    {
+      "name": "escaped quote/backslash record parsed",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "ascii-byte: event order + monotonic timestamps",
+      "ok": true,
+      "detail": "conns=7 terminal=['ok', 'ok', 'declaration_mismatch', 'conflicting_box_details', 'truncated_record', 'ok', 'ok']"
+    }
+  ],
+  "runs": {
+    "live": {
+      "pollDetectedBox1Ms": 0.78,
+      "serverFirstBoxOffsetMs": 51.362,
+      "serverConfirmOffsetMs": 54.386,
+      "serverTerminalOffsetMs": 54.612,
+      "endToEndProbeSeconds": 0.057,
+      "terminalCodes": [
+        "ok"
+      ],
+      "timing": {
+        "E2E-LIVE-VIS": {
+          "firstBoxVisibleMs": 51.37,
+          "confirmMs": 54.385
+        }
+      },
+      "eventCount": 8
+    },
+    "short_utf8_whole": {
+      "timing": {
+        "C-SHORT-GOOD": {
+          "firstBoxVisibleMs": 0.281,
+          "confirmMs": 0.723
+        },
+        "C-SHORT-MISMATCH": {
+          "firstBoxVisibleMs": 0.157,
+          "confirmMs": 0.35
+        },
+        "C-SHORT-CONFLICT": {
+          "firstBoxVisibleMs": 0.322,
+          "confirmMs": 0.566
+        },
+        "C-SHORT-TRUNC": {
+          "firstBoxVisibleMs": 0.26,
+          "confirmMs": null
+        },
+        "C-SHORT-NEXT": {
+          "firstBoxVisibleMs": 0.161,
+          "confirmMs": 0.294
+        }
+      },
+      "inventory": {
+        "totalBoxes": 7,
+        "committedTripCount": 3,
+        "committedTrips": [
+          "C-SHORT-EMPTY",
+          "C-SHORT-GOOD",
+          "C-SHORT-NEXT"
+        ],
+        "distinctBoxNumbers": 7
+      },
+      "terminalCodes": [
+        "ok",
+        "ok",
+        "declaration_mismatch",
+        "conflicting_box_details",
+        "truncated_record",
+        "ok",
+        "ok"
+      ],
+      "eventCount": 63,
+      "replay": {
+        "chunks": 7,
+        "bytes": 4033,
+        "connections": 7,
+        "sendSeconds": 0.00014275898865889758,
+        "wallSeconds": 0.00014972400094848126,
+        "perConnection": [
+          {
+            "chunks": 1,
+            "bytes": 121,
+            "sendSeconds": 5.27159936609678e-05
+          },
+          {
+            "chunks": 1,
+            "bytes": 1133,
+            "sendSeconds": 1.956000050995499e-05
+          },
+          {
+            "chunks": 1,
+            "bytes": 412,
+            "sendSeconds": 1.5347999578807503e-05
+          },
+          {
+            "chunks": 1,
+            "bytes": 500,
+            "sendSeconds": 1.6849000530783087e-05
+          },
+          {
+            "chunks": 1,
+            "bytes": 363,
+            "sendSeconds": 1.3721000868827105e-05
+          },
+          {
+            "chunks": 1,
+            "bytes": 1133,
+            "sendSeconds": 1.2719996448140591e-05
+          },
+          {
+            "chunks": 1,
+            "bytes": 371,
+            "sendSeconds": 1.1844997061416507e-05
+          }
+        ]
+      }
+    },
+    "short_ascii_byte": {
+      "timing": {
+        "C-SHORT-GOOD": {
+          "firstBoxVisibleMs": 0.286,
+          "confirmMs": 0.745
+        },
+        "C-SHORT-MISMATCH": {
+          "firstBoxVisibleMs": 0.22,
+          "confirmMs": 0.427
+        },
+        "C-SHORT-CONFLICT": {
+          "firstBoxVisibleMs": 0.323,
+          "confirmMs": 1.095
+        },
+        "C-SHORT-TRUNC": {
+          "firstBoxVisibleMs": 0.157,
+          "confirmMs": null
+        },
+        "C-SHORT-NEXT": {
+          "firstBoxVisibleMs": 0.159,
+          "confirmMs": 0.28
+        }
+      },
+      "inventory": {
+        "totalBoxes": 7,
+        "committedTripCount": 3,
+        "committedTrips": [
+          "C-SHORT-EMPTY",
+          "C-SHORT-GOOD",
+          "C-SHORT-NEXT"
+        ],
+        "distinctBoxNumbers": 7
+      },
+      "terminalCodes": [
+        "ok",
+        "ok",
+        "declaration_mismatch",
+        "conflicting_box_details",
+        "truncated_record",
+        "ok",
+        "ok"
+      ],
+      "eventCount": 63,
+      "replay": {
+        "chunks": 4508,
+        "bytes": 4508,
+        "connections": 7,
+        "sendSeconds": 0.003275288996519521,
+        "wallSeconds": 0.0032848379996721633,
+        "perConnection": [
+          {
+            "chunks": 121,
+            "bytes": 121,
+            "sendSeconds": 0.00015564599743811414
+          },
+          {
+            "chunks": 1355,
+            "bytes": 1355,
+            "sendSeconds": 0.0008962590000010096
+          },
+          {
+            "chunks": 412,
+            "bytes": 412,
+            "sendSeconds": 0.00029715500568272546
+          },
+          {
+            "chunks": 512,
+            "bytes": 512,
+            "sendSeconds": 0.0003658030036604032
+          },
+          {
+            "chunks": 382,
+            "bytes": 382,
+            "sendSeconds": 0.00029365199588937685
+          },
+          {
+            "chunks": 1355,
+            "bytes": 1355,
+            "sendSeconds": 0.0009451379955862649
+          },
+          {
+            "chunks": 371,
+            "bytes": 371,
+            "sendSeconds": 0.0003216359982616268
+          }
+        ]
+      }
+    }
+  },
+  "passed": true
+}

@@ -1,0 +1,221 @@
+{
+  "suites": {
+    "short": {
+      "connections": [
+        {
+          "encoding": "utf8",
+          "cid": "C0-EMPTY",
+          "tripNo": "C-SHORT-EMPTY",
+          "file": "utf8/C0-EMPTY__C-SHORT-EMPTY.jsonl",
+          "bytes": 121,
+          "boxMessages": 0,
+          "hasTruncatedTail": false
+        },
+        {
+          "encoding": "utf8",
+          "cid": "C1-GOOD",
+          "tripNo": "C-SHORT-GOOD",
+          "file": "utf8/C1-GOOD__C-SHORT-GOOD.jsonl",
+          "bytes": 1133,
+          "boxMessages": 5,
+          "hasTruncatedTail": false
+        },
+        {
+          "encoding": "utf8",
+          "cid": "C2-MISMATCH",
+          "tripNo": "C-SHORT-MISMATCH",
+          "file": "utf8/C2-MISMATCH__C-SHORT-MISMATCH.jsonl",
+          "bytes": 412,
+          "boxMessages": 3,
+          "hasTruncatedTail": false
+        },
+        {
+          "encoding": "utf8",
+          "cid": "C3-CONFLICT",
+          "tripNo": "C-SHORT-CONFLICT",
+          "file": "utf8/C3-CONFLICT__C-SHORT-CONFLICT.jsonl",
+          "bytes": 500,
+          "boxMessages": 3,
+          "hasTruncatedTail": false
+        },
+        {
+          "encoding": "utf8",
+          "cid": "C4-TRUNC",
+          "tripNo": "C-SHORT-TRUNC",
+          "file": "utf8/C4-TRUNC__C-SHORT-TRUNC.jsonl",
+          "bytes": 363,
+          "boxMessages": 2,
+          "hasTruncatedTail": true
+        },
+        {
+          "encoding": "utf8",
+          "cid": "C5-RESEND",
+          "tripNo": "C-SHORT-GOOD",
+          "file": "utf8/C5-RESEND__C-SHORT-GOOD.jsonl",
+          "bytes": 1133,
+          "boxMessages": 5,
+          "hasTruncatedTail": false
+        },
+        {
+          "encoding": "utf8",
+          "cid": "C6-NEXT",
+          "tripNo": "C-SHORT-NEXT",
+          "file": "utf8/C6-NEXT__C-SHORT-NEXT.jsonl",
+          "bytes": 371,
+          "boxMessages": 2,
+          "hasTruncatedTail": false
+        },
+        {
+          "encoding": "ascii",
+          "cid": "C0-EMPTY",
+          "tripNo": "C-SHORT-EMPTY",
+          "file": "ascii/C0-EMPTY__C-SHORT-EMPTY.jsonl",
+          "bytes": 121,
+          "boxMessages": 0,
+          "hasTruncatedTail": false
+        },
+        {
+          "encoding": "ascii",
+          "cid": "C1-GOOD",
+          "tripNo": "C-SHORT-GOOD",
+          "file": "ascii/C1-GOOD__C-SHORT-GOOD.jsonl",
+          "bytes": 1355,
+          "boxMessages": 5,
+          "hasTruncatedTail": false
+        },
+        {
+          "encoding": "ascii",
+          "cid": "C2-MISMATCH",
+          "tripNo": "C-SHORT-MISMATCH",
+          "file": "ascii/C2-MISMATCH__C-SHORT-MISMATCH.jsonl",
+          "bytes": 412,
+          "boxMessages": 3,
+          "hasTruncatedTail": false
+        },
+        {
+          "encoding": "ascii",
+          "cid": "C3-CONFLICT",
+          "tripNo": "C-SHORT-CONFLICT",
+          "file": "ascii/C3-CONFLICT__C-SHORT-CONFLICT.jsonl",
+          "bytes": 512,
+          "boxMessages": 3,
+          "hasTruncatedTail": false
+        },
+        {
+          "encoding": "ascii",
+          "cid": "C4-TRUNC",
+          "tripNo": "C-SHORT-TRUNC",
+          "file": "ascii/C4-TRUNC__C-SHORT-TRUNC.jsonl",
+          "bytes": 382,
+          "boxMessages": 2,
+          "hasTruncatedTail": true
+        },
+        {
+          "encoding": "ascii",
+          "cid": "C5-RESEND",
+          "tripNo": "C-SHORT-GOOD",
+          "file": "ascii/C5-RESEND__C-SHORT-GOOD.jsonl",
+          "bytes": 1355,
+          "boxMessages": 5,
+          "hasTruncatedTail": false
+        },
+        {
+          "encoding": "ascii",
+          "cid": "C6-NEXT",
+          "tripNo": "C-SHORT-NEXT",
+          "file": "ascii/C6-NEXT__C-SHORT-NEXT.jsonl",
+          "bytes": 371,
+          "boxMessages": 2,
+          "hasTruncatedTail": false
+        }
+      ],
+      "recordCount": 20,
+      "avgRecordBodyBytesUtf8": 155.3,
+      "maxRecordBodyBytesUtf8": 342,
+      "expected": {
+        "C-SHORT-EMPTY": {
+          "status": "committed",
+          "code": "ok",
+          "count": 0
+        },
+        "C-SHORT-GOOD": {
+          "status": "committed",
+          "code": "ok",
+          "count": 5
+        },
+        "C-SHORT-MISMATCH": {
+          "status": "rejected",
+          "code": "declaration_mismatch",
+          "count": 3
+        },
+        "C-SHORT-CONFLICT": {
+          "status": "rejected",
+          "code": "conflicting_box_details",
+          "count": 3
+        },
+        "C-SHORT-TRUNC": {
+          "status": "rejected",
+          "code": "truncated_record",
+          "count": 2
+        },
+        "C-SHORT-NEXT": {
+          "status": "committed",
+          "code": "ok",
+          "count": 2
+        },
+        "resendConnections": [
+          "C5-RESEND"
+        ],
+        "finalInventoryTotal": 7,
+        "committedTripOrder": [
+          "C-SHORT-EMPTY",
+          "C-SHORT-GOOD",
+          "C-SHORT-NEXT"
+        ]
+      }
+    },
+    "large": {
+      "connections": [
+        {
+          "encoding": "utf8",
+          "cid": "L0-BAD-TAIL",
+          "tripNo": "L24K-A-BAD",
+          "file": "utf8/L0-BAD-TAIL__L24K-A-BAD.jsonl",
+          "bytes": 1751838,
+          "boxMessages": 12000,
+          "hasTruncatedTail": true
+        },
+        {
+          "encoding": "utf8",
+          "cid": "L1-NEXT-OK",
+          "tripNo": "L24K-B-OK",
+          "file": "utf8/L1-NEXT-OK__L24K-B-OK.jsonl",
+          "bytes": 1804369,
+          "boxMessages": 12000,
+          "hasTruncatedTail": false
+        }
+      ],
+      "recordCount": 24000,
+      "avgRecordBodyBytesUtf8": 147.16,
+      "maxRecordBodyBytesUtf8": 182,
+      "expected": {
+        "trips": [
+          {
+            "tripNo": "L24K-A-BAD",
+            "status": "rejected",
+            "code": "truncated_record",
+            "count": 12000
+          },
+          {
+            "tripNo": "L24K-B-OK",
+            "status": "committed",
+            "code": "ok",
+            "count": 12000
+          }
+        ],
+        "finalInventoryTotal": 12000,
+        "totalBoxRecords": 24000
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+
+[core] mode=byte bytes=3556207 warmup=1 runs=5
+  warmup 0: 40.937s outcomeOk=True
+  measured 1/5: 33.333s firstBox@0.968ms l2confirm@33327.699ms peakPending=1.7092MiB outcomeOk=True
+  measured 2/5: 50.593s firstBox@4.33ms l2confirm@50498.833ms peakPending=1.7092MiB outcomeOk=True
+  measured 3/5: 8.077s firstBox@13.185ms l2confirm@8069.079ms peakPending=1.7092MiB outcomeOk=True
+  measured 4/5: 2.726s firstBox@0.273ms l2confirm@2724.863ms peakPending=1.7092MiB outcomeOk=True
+  measured 5/5: 2.576s firstBox@0.427ms l2confirm@2574.66ms peakPending=1.7092MiB outcomeOk=True
+  [core] median=8.077s pass(<18.0)=True outcomes=True
+
+[core] mode=burst bytes=3556207 warmup=1 runs=5
+  warmup 0: 2.117s outcomeOk=True
+  measured 1/5: 2.369s firstBox@0.991ms l2confirm@2366.781ms peakPending=1.7092MiB outcomeOk=True
+  measured 2/5: 2.081s firstBox@1.013ms l2confirm@2079.142ms peakPending=1.7092MiB outcomeOk=True
+  measured 3/5: 2.429s firstBox@0.831ms l2confirm@2427.211ms peakPending=1.7092MiB outcomeOk=True
+  measured 4/5: 2.282s firstBox@0.869ms l2confirm@2276.139ms peakPending=1.7092MiB outcomeOk=True
+  measured 5/5: 2.167s firstBox@1.218ms l2confirm@2165.877ms peakPending=1.7092MiB outcomeOk=True
+  [core] median=2.282s pass(<18.0)=True outcomes=True
+
+[tcp] mode=byte warmup=1 measured=1 (real server subprocess + real sockets)
+  tcp warmup 0: wall=7.101s rssHwm=54120KiB ok=True
+  tcp measured 1/1: wall=6.449s send=6.294s span=6.439s rssHwm=54.0MiB ok=True
+  [tcp] median wall=6.449s; max RSS HWM=53.96MiB pass(<=96)=True; outcomes=True
+
+[tcp] mode=burst warmup=1 measured=5 (real server subprocess + real sockets)
+  tcp warmup 0: wall=1.992s rssHwm=49516KiB ok=True
+  tcp measured 1/5: wall=2.143s send=0.043s span=2.108s rssHwm=48.4MiB ok=True
+  tcp measured 2/5: wall=2.191s send=0.041s span=2.164s rssHwm=48.4MiB ok=True
+  tcp measured 3/5: wall=2.096s send=0.041s span=2.055s rssHwm=48.4MiB ok=True
+  tcp measured 4/5: wall=2.096s send=0.041s span=2.093s rssHwm=48.4MiB ok=True
+  tcp measured 5/5: wall=6.22s send=0.041s span=6.187s rssHwm=48.4MiB ok=True
+  [tcp] median wall=2.143s; max RSS HWM=48.36MiB pass(<=96)=True; outcomes=True
+
+BENCH allPassed=True wallGate=True rssGate=True outcomes=True elapsed=189.8s wrote /workspace/artifacts/bench_result.json

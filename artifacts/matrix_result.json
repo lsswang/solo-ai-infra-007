@@ -1,0 +1,52 @@
+{
+  "encodings": {
+    "utf8": {
+      "families": {
+        "byte": {
+          "configs": 1,
+          "eventSignatureMatch": true,
+          "stateSnapshotMatch": true
+        },
+        "emptyBlocks": {
+          "configs": 1,
+          "eventSignatureMatch": true,
+          "stateSnapshotMatch": true
+        },
+        "singleCut": {
+          "configs": 4040,
+          "mismatches": [],
+          "match": true
+        }
+      },
+      "goldenEvents": 63,
+      "goldenSignatureRows": 63
+    },
+    "ascii": {
+      "families": {
+        "byte": {
+          "configs": 1,
+          "eventSignatureMatch": true,
+          "stateSnapshotMatch": true
+        },
+        "emptyBlocks": {
+          "configs": 1,
+          "eventSignatureMatch": true,
+          "stateSnapshotMatch": true
+        },
+        "singleCut": {
+          "configs": 4515,
+          "mismatches": [],
+          "match": true
+        }
+      },
+      "goldenEvents": 63,
+      "goldenSignatureRows": 63
+    }
+  },
+  "passed": true,
+  "crossEncodingEventMatch": true,
+  "crossEncodingStateMatch": true,
+  "totalConfigurations": 8559,
+  "elapsedSeconds": 4.672,
+  "problems": []
+}

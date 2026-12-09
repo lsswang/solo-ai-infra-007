@@ -1,0 +1,4 @@
+{"kind":"trip","tripNo":"C-SHORT-TRUNC","declaredBoxes":3}
+{"kind":"box","tripNo":"C-SHORT-TRUNC","seq":1,"boxNo":"BX-T-001","detail":{"weightKg":11.1}}
+{"kind":"box","tripNo":"C-SHORT-TRUNC","seq":2,"boxNo":"BX-T-002","detail":{"weightKg":12.2}}
+{"kind":"box","tripNo":"C-SHORT-TRUNC","seq":3,"boxNo":"BX-T-003","detail":{"weightKg":7.7,"note":{"level1":{"level2":{"level3":{"level

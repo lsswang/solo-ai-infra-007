@@ -1,0 +1,5 @@
+{"kind":"trip","tripNo":"C-SHORT-MISMATCH","declaredBoxes":3}
+{"kind":"box","tripNo":"C-SHORT-MISMATCH","seq":1,"boxNo":"BX-M-001","detail":{"weightKg":11}}
+{"kind":"box","tripNo":"C-SHORT-MISMATCH","seq":2,"boxNo":"BX-M-002","detail":{"weightKg":12}}
+{"kind":"box","tripNo":"C-SHORT-MISMATCH","seq":3,"boxNo":"BX-M-003","detail":{"weightKg":13}}
+{"kind":"confirm","tripNo":"C-SHORT-MISMATCH","declaredBoxes":4}

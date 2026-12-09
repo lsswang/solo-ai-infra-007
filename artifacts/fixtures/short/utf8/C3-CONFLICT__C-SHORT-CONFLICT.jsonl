@@ -1,0 +1,5 @@
+{"kind":"trip","tripNo":"C-SHORT-CONFLICT","declaredBoxes":3}
+{"kind":"box","tripNo":"C-SHORT-CONFLICT","seq":1,"boxNo":"BX-C-001","detail":{"weightKg":10.0,"state":"empty","owner":"甲班"}}
+{"kind":"box","tripNo":"C-SHORT-CONFLICT","seq":2,"boxNo":"BX-C-002","detail":{"weightKg":8.0,"state":"empty"}}
+{"kind":"box","tripNo":"C-SHORT-CONFLICT","seq":3,"boxNo":"BX-C-001","detail":{"weightKg":99.0,"state":"loaded","owner":"乙班"}}
+{"kind":"confirm","tripNo":"C-SHORT-CONFLICT","declaredBoxes":3}

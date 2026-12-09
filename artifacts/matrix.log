@@ -1,0 +1,5 @@
+[utf8] golden events=63 byte=True empty=True cuts=4040 mismatches=0
+[ascii] golden events=63 byte=True empty=True cuts=4515 mismatches=0
+matrix: 8559 configurations in 56.973s; crossEncoding=True/True; PASSED=True
+wrote /workspace/artifacts/matrix_result.json
+EXIT=0

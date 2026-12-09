@@ -1,0 +1,7 @@
+{"kind":"trip","tripNo":"C-SHORT-GOOD","declaredBoxes":5}
+{"kind":"box","tripNo":"C-SHORT-GOOD","seq":1,"boxNo":"BX-G-001","detail":{"sku":"TZX-600400","name":"\u6807\u51c6\u5468\u8f6c\u7bb1","weightKg":12.5,"stackable":true}}
+{"kind":"box","tripNo":"C-SHORT-GOOD","seq":2,"boxNo":"BX-\u7bb1\u53f7-\u7532-002","detail":{"sku":"TZX-\u6df1-08","name":"\u6df1\u5d4c\u5957\u8bf4\u660e\u7bb1","depthNote":{"level1":{"level2":{"level3":{"level4":{"level5":{"level6":{"level7":{"text":"\u5468\u8f6c\u7bb1\u5408\u6cd5\u8bf4\u660e\uff1a\u9632\u96e8\u3001\u9632\u6f6e\u3001\u6700\u591a\u516b\u5c42\u5d4c\u5957","seq":1}}}}}}}},"tags":["\u4e2d\u6587\u6807\u7b7e","\u516b\u5c42","legal"]}}
+{"kind":"box","tripNo":"C-SHORT-GOOD","seq":3,"boxNo":"BX-G-003","detail":{"items":[{"code":"A-01","qty":2},{"code":"A-02","qty":5,"pack":{"inner":[1,2,{"ok":true}]}}],"note":"\u6570\u7ec4\u4e0e\u5bf9\u8c61\u6df7\u5408\u5d4c\u5957"}}
+{"kind":"box","tripNo":"C-SHORT-GOOD","seq":4,"boxNo":"BX-G-004","detail":{"note":"\u542b\u5f15\u53f7\"\u4e0e\u53cd\u659c\u6760\\\u7684\u5408\u6cd5\u6587\u672c\t\u5236\u8868","escaped":"\u6362\u884c\u4e0d\u5e94\u51fa\u73b0\u539f\u59cb\u6362\u884c: \\n"}}
+{"kind":"box","tripNo":"C-SHORT-GOOD","seq":5,"boxNo":"BX-G-005","detail":{"weightKg":0,"fragile":null,"count":0,"ratio":3.5}}
+{"kind":"confirm","tripNo":"C-SHORT-GOOD","declaredBoxes":5}

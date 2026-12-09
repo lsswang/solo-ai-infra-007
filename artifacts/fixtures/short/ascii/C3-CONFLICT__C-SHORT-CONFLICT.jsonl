@@ -1,0 +1,5 @@
+{"kind":"trip","tripNo":"C-SHORT-CONFLICT","declaredBoxes":3}
+{"kind":"box","tripNo":"C-SHORT-CONFLICT","seq":1,"boxNo":"BX-C-001","detail":{"weightKg":10.0,"state":"empty","owner":"\u7532\u73ed"}}
+{"kind":"box","tripNo":"C-SHORT-CONFLICT","seq":2,"boxNo":"BX-C-002","detail":{"weightKg":8.0,"state":"empty"}}
+{"kind":"box","tripNo":"C-SHORT-CONFLICT","seq":3,"boxNo":"BX-C-001","detail":{"weightKg":99.0,"state":"loaded","owner":"\u4e59\u73ed"}}
+{"kind":"confirm","tripNo":"C-SHORT-CONFLICT","declaredBoxes":3}

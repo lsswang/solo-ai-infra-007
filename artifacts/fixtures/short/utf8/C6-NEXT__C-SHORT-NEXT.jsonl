@@ -1,0 +1,4 @@
+{"kind":"trip","tripNo":"C-SHORT-NEXT","declaredBoxes":2}
+{"kind":"box","tripNo":"C-SHORT-NEXT","seq":1,"boxNo":"BX-M-001","detail":{"weightKg":21.0,"trip":"C-SHORT-NEXT","new":true}}
+{"kind":"box","tripNo":"C-SHORT-NEXT","seq":2,"boxNo":"BX-C-001","detail":{"weightKg":22.0,"trip":"C-SHORT-NEXT","new":true}}
+{"kind":"confirm","tripNo":"C-SHORT-NEXT","declaredBoxes":2}

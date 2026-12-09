@@ -1,0 +1,2 @@
+boxstation listening tcp=127.0.0.1:46383 http=127.0.0.1:57583 event_log=/workspace/artifacts/e2e-runs/short-utf8-whole/events.jsonl
+boxstation shutting down

@@ -1,0 +1,2 @@
+boxstation listening tcp=127.0.0.1:53211 http=127.0.0.1:36633 event_log=/workspace/artifacts/bench-runs/tcp-burst-measured-3/events.jsonl
+boxstation shutting down

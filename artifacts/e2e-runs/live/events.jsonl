@@ -1,0 +1,8 @@
+{"i":1,"t":0.018597,"wall":"2026-12-09T15:18:00.903+00:00","ev":"connection_open","conn":"tcp-00001"}
+{"i":2,"t":0.019034,"wall":"2026-12-09T15:18:00.904+00:00","ev":"conn_first_data","conn":"tcp-00001","bytes":58}
+{"i":3,"t":0.019291,"wall":"2026-12-09T15:18:00.904+00:00","ev":"trip_identity","conn":"tcp-00001","trip":"E2E-LIVE-VIS","declared":2,"resend":false}
+{"i":4,"t":0.070404,"wall":"2026-12-09T15:18:00.955+00:00","ev":"box_visible","conn":"tcp-00001","trip":"E2E-LIVE-VIS","seq":1,"boxNo":"LIVE-箱-001","wire":174,"pendingBoxes":1,"pendingBytes":174}
+{"i":5,"t":0.072424,"wall":"2026-12-09T15:18:00.957+00:00","ev":"box_visible","conn":"tcp-00001","trip":"E2E-LIVE-VIS","seq":2,"boxNo":"LIVE-BX-002","wire":94,"pendingBoxes":2,"pendingBytes":268}
+{"i":6,"t":0.073419,"wall":"2026-12-09T15:18:00.958+00:00","ev":"confirm_received","conn":"tcp-00001","trip":"E2E-LIVE-VIS","declared":2}
+{"i":7,"t":0.073655,"wall":"2026-12-09T15:18:00.958+00:00","ev":"trip_committed","conn":"tcp-00001","trip":"E2E-LIVE-VIS","count":2,"inventoryTotal":2,"receiptId":"RCpt-E2E-LIVE-VIS-ok"}
+{"i":8,"t":0.074816,"wall":"2026-12-09T15:18:00.959+00:00","ev":"connection_closed","conn":"tcp-00001","trip":"E2E-LIVE-VIS","halfLeftover":false,"leftoverBytes":1}

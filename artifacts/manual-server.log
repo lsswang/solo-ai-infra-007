@@ -1,0 +1,2 @@
+boxstation listening tcp=127.0.0.1:9100 http=127.0.0.1:9101 event_log=artifacts/manual-events.jsonl
+boxstation shutting down

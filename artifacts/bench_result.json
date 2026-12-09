@@ -1,0 +1,626 @@
+{
+  "generatedAt": "2026-12-09T15:09:24+0000",
+  "python": "3.11.2",
+  "hostLoad": "3.30 7.29 7.83 17/399 2648",
+  "thresholds": {
+    "medianCoreWallSeconds": 18.0,
+    "consumerRssMiB": 96
+  },
+  "coreProcessing": {
+    "byte": {
+      "mode": "byte",
+      "chunkShape": "1-byte chunks",
+      "totalStreamBytes": 3556207,
+      "warmupRuns": 1,
+      "measuredRuns": 5,
+      "measuredWallsSeconds": [
+        33.333,
+        50.593,
+        8.077,
+        2.726,
+        2.576
+      ],
+      "medianWallSeconds": 8.077,
+      "wallLimitSeconds": 18.0,
+      "wallThresholdPass": true,
+      "outcomesAllOk": true,
+      "headlineFromRun": "run-2",
+      "headlineMetrics": {
+        "firstBoxVisibleAtMs": 13.185,
+        "serverSpanSeconds": 8.071,
+        "pendingPeakOverall": {
+          "boxes": 12000,
+          "bytes": 1792248,
+          "mib": 1.7092
+        },
+        "trips": {
+          "L24K-A-BAD": {
+            "firstBoxVisibleOffsetMs": 13.185,
+            "confirmOffsetMs": null,
+            "terminalOffsetMs": 6628.25,
+            "terminalCode": "truncated_record",
+            "terminalCount": 12000
+          },
+          "L24K-B-OK": {
+            "firstBoxVisibleOffsetMs": 6629.294,
+            "confirmOffsetMs": 8069.079,
+            "terminalOffsetMs": 8071.487,
+            "terminalCode": "ok",
+            "terminalCount": 12000
+          }
+        }
+      },
+      "records": [
+        {
+          "wallSeconds": 40.937,
+          "tripStates": {
+            "L24K-A-BAD": {
+              "status": "rejected",
+              "code": "truncated_record",
+              "boxCount": 12000
+            },
+            "L24K-B-OK": {
+              "status": "committed",
+              "code": "ok",
+              "boxCount": 12000
+            }
+          },
+          "inventoryTotal": 12000,
+          "outcomeOk": true,
+          "tag": "warmup-0",
+          "firstBoxVisibleAtMs": 0.827,
+          "pendingPeakMib": 1.7092
+        },
+        {
+          "wallSeconds": 33.333,
+          "tripStates": {
+            "L24K-A-BAD": {
+              "status": "rejected",
+              "code": "truncated_record",
+              "boxCount": 12000
+            },
+            "L24K-B-OK": {
+              "status": "committed",
+              "code": "ok",
+              "boxCount": 12000
+            }
+          },
+          "inventoryTotal": 12000,
+          "outcomeOk": true,
+          "tag": "run-0",
+          "firstBoxVisibleAtMs": 0.968,
+          "pendingPeakMib": 1.7092
+        },
+        {
+          "wallSeconds": 50.593,
+          "tripStates": {
+            "L24K-A-BAD": {
+              "status": "rejected",
+              "code": "truncated_record",
+              "boxCount": 12000
+            },
+            "L24K-B-OK": {
+              "status": "committed",
+              "code": "ok",
+              "boxCount": 12000
+            }
+          },
+          "inventoryTotal": 12000,
+          "outcomeOk": true,
+          "tag": "run-1",
+          "firstBoxVisibleAtMs": 4.33,
+          "pendingPeakMib": 1.7092
+        },
+        {
+          "wallSeconds": 8.077,
+          "tripStates": {
+            "L24K-A-BAD": {
+              "status": "rejected",
+              "code": "truncated_record",
+              "boxCount": 12000
+            },
+            "L24K-B-OK": {
+              "status": "committed",
+              "code": "ok",
+              "boxCount": 12000
+            }
+          },
+          "inventoryTotal": 12000,
+          "outcomeOk": true,
+          "tag": "run-2",
+          "firstBoxVisibleAtMs": 13.185,
+          "pendingPeakMib": 1.7092
+        },
+        {
+          "wallSeconds": 2.726,
+          "tripStates": {
+            "L24K-A-BAD": {
+              "status": "rejected",
+              "code": "truncated_record",
+              "boxCount": 12000
+            },
+            "L24K-B-OK": {
+              "status": "committed",
+              "code": "ok",
+              "boxCount": 12000
+            }
+          },
+          "inventoryTotal": 12000,
+          "outcomeOk": true,
+          "tag": "run-3",
+          "firstBoxVisibleAtMs": 0.273,
+          "pendingPeakMib": 1.7092
+        },
+        {
+          "wallSeconds": 2.576,
+          "tripStates": {
+            "L24K-A-BAD": {
+              "status": "rejected",
+              "code": "truncated_record",
+              "boxCount": 12000
+            },
+            "L24K-B-OK": {
+              "status": "committed",
+              "code": "ok",
+              "boxCount": 12000
+            }
+          },
+          "inventoryTotal": 12000,
+          "outcomeOk": true,
+          "tag": "run-4",
+          "firstBoxVisibleAtMs": 0.427,
+          "pendingPeakMib": 1.7092
+        }
+      ]
+    },
+    "burst": {
+      "mode": "burst",
+      "chunkShape": "16384-byte chunks",
+      "totalStreamBytes": 3556207,
+      "warmupRuns": 1,
+      "measuredRuns": 5,
+      "measuredWallsSeconds": [
+        2.369,
+        2.081,
+        2.429,
+        2.282,
+        2.167
+      ],
+      "medianWallSeconds": 2.282,
+      "wallLimitSeconds": 18.0,
+      "wallThresholdPass": true,
+      "outcomesAllOk": true,
+      "headlineFromRun": "run-3",
+      "headlineMetrics": {
+        "firstBoxVisibleAtMs": 0.869,
+        "serverSpanSeconds": 2.281,
+        "pendingPeakOverall": {
+          "boxes": 12000,
+          "bytes": 1792248,
+          "mib": 1.7092
+        },
+        "trips": {
+          "L24K-A-BAD": {
+            "firstBoxVisibleOffsetMs": 0.869,
+            "confirmOffsetMs": null,
+            "terminalOffsetMs": 1057.509,
+            "terminalCode": "truncated_record",
+            "terminalCount": 12000
+          },
+          "L24K-B-OK": {
+            "firstBoxVisibleOffsetMs": 1058.548,
+            "confirmOffsetMs": 2276.139,
+            "terminalOffsetMs": 2280.596,
+            "terminalCode": "ok",
+            "terminalCount": 12000
+          }
+        }
+      },
+      "records": [
+        {
+          "wallSeconds": 2.117,
+          "tripStates": {
+            "L24K-A-BAD": {
+              "status": "rejected",
+              "code": "truncated_record",
+              "boxCount": 12000
+            },
+            "L24K-B-OK": {
+              "status": "committed",
+              "code": "ok",
+              "boxCount": 12000
+            }
+          },
+          "inventoryTotal": 12000,
+          "outcomeOk": true,
+          "tag": "warmup-0",
+          "firstBoxVisibleAtMs": 0.86,
+          "pendingPeakMib": 1.7092
+        },
+        {
+          "wallSeconds": 2.369,
+          "tripStates": {
+            "L24K-A-BAD": {
+              "status": "rejected",
+              "code": "truncated_record",
+              "boxCount": 12000
+            },
+            "L24K-B-OK": {
+              "status": "committed",
+              "code": "ok",
+              "boxCount": 12000
+            }
+          },
+          "inventoryTotal": 12000,
+          "outcomeOk": true,
+          "tag": "run-0",
+          "firstBoxVisibleAtMs": 0.991,
+          "pendingPeakMib": 1.7092
+        },
+        {
+          "wallSeconds": 2.081,
+          "tripStates": {
+            "L24K-A-BAD": {
+              "status": "rejected",
+              "code": "truncated_record",
+              "boxCount": 12000
+            },
+            "L24K-B-OK": {
+              "status": "committed",
+              "code": "ok",
+              "boxCount": 12000
+            }
+          },
+          "inventoryTotal": 12000,
+          "outcomeOk": true,
+          "tag": "run-1",
+          "firstBoxVisibleAtMs": 1.013,
+          "pendingPeakMib": 1.7092
+        },
+        {
+          "wallSeconds": 2.429,
+          "tripStates": {
+            "L24K-A-BAD": {
+              "status": "rejected",
+              "code": "truncated_record",
+              "boxCount": 12000
+            },
+            "L24K-B-OK": {
+              "status": "committed",
+              "code": "ok",
+              "boxCount": 12000
+            }
+          },
+          "inventoryTotal": 12000,
+          "outcomeOk": true,
+          "tag": "run-2",
+          "firstBoxVisibleAtMs": 0.831,
+          "pendingPeakMib": 1.7092
+        },
+        {
+          "wallSeconds": 2.282,
+          "tripStates": {
+            "L24K-A-BAD": {
+              "status": "rejected",
+              "code": "truncated_record",
+              "boxCount": 12000
+            },
+            "L24K-B-OK": {
+              "status": "committed",
+              "code": "ok",
+              "boxCount": 12000
+            }
+          },
+          "inventoryTotal": 12000,
+          "outcomeOk": true,
+          "tag": "run-3",
+          "firstBoxVisibleAtMs": 0.869,
+          "pendingPeakMib": 1.7092
+        },
+        {
+          "wallSeconds": 2.167,
+          "tripStates": {
+            "L24K-A-BAD": {
+              "status": "rejected",
+              "code": "truncated_record",
+              "boxCount": 12000
+            },
+            "L24K-B-OK": {
+              "status": "committed",
+              "code": "ok",
+              "boxCount": 12000
+            }
+          },
+          "inventoryTotal": 12000,
+          "outcomeOk": true,
+          "tag": "run-4",
+          "firstBoxVisibleAtMs": 1.218,
+          "pendingPeakMib": 1.7092
+        }
+      ]
+    }
+  },
+  "tcpProcess": {
+    "byte": {
+      "mode": "byte",
+      "warmupRuns": 1,
+      "measuredRuns": 1,
+      "measuredWallsSeconds": [
+        6.449
+      ],
+      "medianWallSeconds": 6.449,
+      "maxConsumerRssHwmKib": 55260,
+      "maxConsumerRssHwmMiB": 53.96,
+      "rssLimitKib": 98304,
+      "rssThresholdPass": true,
+      "outcomesAllOk": true,
+      "records": [
+        {
+          "mode": "byte",
+          "tag": "warmup-0",
+          "runDir": "/workspace/artifacts/bench-runs/tcp-byte-warmup-0",
+          "wallSeconds": 7.101,
+          "replay": {
+            "clientWallSeconds": 7.098,
+            "chunks": 3556207,
+            "bytes": 3556207,
+            "sendSeconds": 7.098
+          },
+          "settled": true,
+          "tripStates": {
+            "L24K-A-BAD": {
+              "status": "rejected",
+              "code": "truncated_record",
+              "boxCount": 12000
+            },
+            "L24K-B-OK": {
+              "status": "committed",
+              "code": "ok",
+              "boxCount": 12000
+            }
+          },
+          "inventoryTotal": 12000,
+          "rssKib": 54116,
+          "ruMaxRssKib": 89128,
+          "vmHwmKib": 54120,
+          "outcomeOk": true
+        },
+        {
+          "mode": "byte",
+          "tag": "measured-0",
+          "runDir": "/workspace/artifacts/bench-runs/tcp-byte-measured-0",
+          "wallSeconds": 6.449,
+          "replay": {
+            "clientWallSeconds": 6.294,
+            "chunks": 3556207,
+            "bytes": 3556207,
+            "sendSeconds": 6.294
+          },
+          "settled": true,
+          "tripStates": {
+            "L24K-A-BAD": {
+              "status": "rejected",
+              "code": "truncated_record",
+              "boxCount": 12000
+            },
+            "L24K-B-OK": {
+              "status": "committed",
+              "code": "ok",
+              "boxCount": 12000
+            }
+          },
+          "inventoryTotal": 12000,
+          "rssKib": 55260,
+          "ruMaxRssKib": 89128,
+          "vmHwmKib": 55260,
+          "outcomeOk": true
+        }
+      ]
+    },
+    "burst": {
+      "mode": "burst",
+      "warmupRuns": 1,
+      "measuredRuns": 5,
+      "measuredWallsSeconds": [
+        2.143,
+        2.191,
+        2.096,
+        2.096,
+        6.22
+      ],
+      "medianWallSeconds": 2.143,
+      "maxConsumerRssHwmKib": 49524,
+      "maxConsumerRssHwmMiB": 48.36,
+      "rssLimitKib": 98304,
+      "rssThresholdPass": true,
+      "outcomesAllOk": true,
+      "records": [
+        {
+          "mode": "burst",
+          "tag": "warmup-0",
+          "runDir": "/workspace/artifacts/bench-runs/tcp-burst-warmup-0",
+          "wallSeconds": 1.992,
+          "replay": {
+            "clientWallSeconds": 0.044,
+            "chunks": 218,
+            "bytes": 3556207,
+            "sendSeconds": 0.043
+          },
+          "settled": true,
+          "tripStates": {
+            "L24K-A-BAD": {
+              "status": "rejected",
+              "code": "truncated_record",
+              "boxCount": 12000
+            },
+            "L24K-B-OK": {
+              "status": "committed",
+              "code": "ok",
+              "boxCount": 12000
+            }
+          },
+          "inventoryTotal": 12000,
+          "rssKib": 49516,
+          "ruMaxRssKib": 89128,
+          "vmHwmKib": 49516,
+          "outcomeOk": true
+        },
+        {
+          "mode": "burst",
+          "tag": "measured-0",
+          "runDir": "/workspace/artifacts/bench-runs/tcp-burst-measured-0",
+          "wallSeconds": 2.143,
+          "replay": {
+            "clientWallSeconds": 0.043,
+            "chunks": 218,
+            "bytes": 3556207,
+            "sendSeconds": 0.043
+          },
+          "settled": true,
+          "tripStates": {
+            "L24K-A-BAD": {
+              "status": "rejected",
+              "code": "truncated_record",
+              "boxCount": 12000
+            },
+            "L24K-B-OK": {
+              "status": "committed",
+              "code": "ok",
+              "boxCount": 12000
+            }
+          },
+          "inventoryTotal": 12000,
+          "rssKib": 49516,
+          "ruMaxRssKib": 89128,
+          "vmHwmKib": 49516,
+          "outcomeOk": true
+        },
+        {
+          "mode": "burst",
+          "tag": "measured-1",
+          "runDir": "/workspace/artifacts/bench-runs/tcp-burst-measured-1",
+          "wallSeconds": 2.191,
+          "replay": {
+            "clientWallSeconds": 0.041,
+            "chunks": 218,
+            "bytes": 3556207,
+            "sendSeconds": 0.041
+          },
+          "settled": true,
+          "tripStates": {
+            "L24K-A-BAD": {
+              "status": "rejected",
+              "code": "truncated_record",
+              "boxCount": 12000
+            },
+            "L24K-B-OK": {
+              "status": "committed",
+              "code": "ok",
+              "boxCount": 12000
+            }
+          },
+          "inventoryTotal": 12000,
+          "rssKib": 49520,
+          "ruMaxRssKib": 89128,
+          "vmHwmKib": 49520,
+          "outcomeOk": true
+        },
+        {
+          "mode": "burst",
+          "tag": "measured-2",
+          "runDir": "/workspace/artifacts/bench-runs/tcp-burst-measured-2",
+          "wallSeconds": 2.096,
+          "replay": {
+            "clientWallSeconds": 0.041,
+            "chunks": 218,
+            "bytes": 3556207,
+            "sendSeconds": 0.041
+          },
+          "settled": true,
+          "tripStates": {
+            "L24K-A-BAD": {
+              "status": "rejected",
+              "code": "truncated_record",
+              "boxCount": 12000
+            },
+            "L24K-B-OK": {
+              "status": "committed",
+              "code": "ok",
+              "boxCount": 12000
+            }
+          },
+          "inventoryTotal": 12000,
+          "rssKib": 49512,
+          "ruMaxRssKib": 89128,
+          "vmHwmKib": 49512,
+          "outcomeOk": true
+        },
+        {
+          "mode": "burst",
+          "tag": "measured-3",
+          "runDir": "/workspace/artifacts/bench-runs/tcp-burst-measured-3",
+          "wallSeconds": 2.096,
+          "replay": {
+            "clientWallSeconds": 0.041,
+            "chunks": 218,
+            "bytes": 3556207,
+            "sendSeconds": 0.041
+          },
+          "settled": true,
+          "tripStates": {
+            "L24K-A-BAD": {
+              "status": "rejected",
+              "code": "truncated_record",
+              "boxCount": 12000
+            },
+            "L24K-B-OK": {
+              "status": "committed",
+              "code": "ok",
+              "boxCount": 12000
+            }
+          },
+          "inventoryTotal": 12000,
+          "rssKib": 49524,
+          "ruMaxRssKib": 89128,
+          "vmHwmKib": 49524,
+          "outcomeOk": true
+        },
+        {
+          "mode": "burst",
+          "tag": "measured-4",
+          "runDir": "/workspace/artifacts/bench-runs/tcp-burst-measured-4",
+          "wallSeconds": 6.22,
+          "replay": {
+            "clientWallSeconds": 0.041,
+            "chunks": 218,
+            "bytes": 3556207,
+            "sendSeconds": 0.041
+          },
+          "settled": true,
+          "tripStates": {
+            "L24K-A-BAD": {
+              "status": "rejected",
+              "code": "truncated_record",
+              "boxCount": 12000
+            },
+            "L24K-B-OK": {
+              "status": "committed",
+              "code": "ok",
+              "boxCount": 12000
+            }
+          },
+          "inventoryTotal": 12000,
+          "rssKib": 49516,
+          "ruMaxRssKib": 89128,
+          "vmHwmKib": 49516,
+          "outcomeOk": true
+        }
+      ]
+    }
+  },
+  "wallGatePass": true,
+  "rssGatePass": true,
+  "outcomesPass": true,
+  "allPassed": true,
+  "elapsedSeconds": 189.8
+}
